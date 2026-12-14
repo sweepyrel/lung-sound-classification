@@ -48,12 +48,6 @@ Classification performance of the two feature extraction methods, as reported in
 
 The best reported result was achieved using a **Support Vector Machine (SVM) with an RBF kernel**, obtaining **95.95% accuracy** with DWT-FDispEn features.
 
-### Confusion Matrix
-
-<p align="center">
-  <img src="images/confusion_matrix.png" width="550" alt="Confusion matrix of the best model"/>
-</p>
-
 ## Workflow
 
 ```text
@@ -96,7 +90,6 @@ The dataset is **not included** in this repository. It can be accessed through t
 | Classes              | Normal, Wheezing, Crackle, Friction Rub, Stridor |
 | Wavelet              | Daubechies 4 (db4)                               |
 | Decomposition Levels | 5                                                |
-| Validation           | [ISI SESUAI PAPER, mis. 10-fold cross-validation] |
 
 ## Models Evaluated
 
@@ -114,8 +107,6 @@ lung-sound-classification/
 │   ├── 01_dwt_fdispen.m
 │   ├── 02_ml_evaluation_dwt_fdispen.ipynb
 │   └── README.md
-├── images/
-│   └── confusion_matrix.png
 ├── LICENSE
 └── README.md
 ```
@@ -152,7 +143,7 @@ Open `notebooks/02_ml_evaluation_dwt_fdispen.ipynb` in Google Colab or Jupyter N
 ## Limitations
 
 - **Limited Dataset Size:** The dataset contains 99 samples across five classes. This relatively small sample size may limit the generalizability of the classification results.
-- **Small Performance Margin:** With 99 samples, a difference of about two percentage points corresponds to only a few samples, so the comparison between feature extraction methods should be interpreted with caution.
+- **Small Performance Margin:** With a small dataset, a difference of about two percentage points between feature extraction methods should be interpreted with caution.
 - **Dataset Diversity:** The evaluation is based on a single dataset. Performance on recordings from different devices, environments, and patient populations remains to be investigated.
 - **Further Validation:** Additional evaluation using larger and more diverse datasets is needed before considering real-world clinical applications.
 
